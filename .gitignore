@@ -1,0 +1,17 @@
+# 数据库文件
+*.db
+
+# 前端依赖
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# 系统文件
+.DS_Store
+
+# Playwright 测试产物
+.playwright-mcp/
